@@ -7,7 +7,7 @@
 [usermanual]: https://github.com/myproject/wiki/User-manual
 
 ### Part II - A more complex panel for an existing synth
-* II.1
+II.1
 * II.2
 * II.3
 * II.4

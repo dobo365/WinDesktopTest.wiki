@@ -38,13 +38,13 @@ Vérification de la mise en forme des caractères :
 
 Pour intégrer du code en ligne, utilisez les accents graves comme `let data = 42`. Pour un bloc de code complet avec coloration syntaxique :
 
-`
+```
 function testRendu(statut) {
     if (statut === true) {
         return "Rendu OK";
     }
 }
-`
+```
 
 ### Titre H5 : Liens et Images
 

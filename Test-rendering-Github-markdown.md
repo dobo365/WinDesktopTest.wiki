@@ -38,7 +38,7 @@ Vérification de la mise en forme des caractères :
 
 Pour intégrer du code en ligne, utilisez les accents graves comme `let data = 42`. Pour un bloc de code complet avec coloration syntaxique :
 
-```
+```javascript
 function testRendu(statut) {
     if (statut === true) {
         return "Rendu OK";
@@ -54,12 +54,13 @@ Vous pouvez insérer un [Lien Externe GitHub Docs](https://github.com) ou ajoute
 
 ### Titre H6 : Tableaux (GFM vs BarelyML)
 
-
 | Identifiant | Nom du Produit | Statut |
 | :--- | :---: | ---: |
 | #001 | Élément Gauche | En stock |
 | #002 | Élément Centré | *Épuisé* |
 | #003 | Élément Droite | **Faible** |
+| #004 | Élément Centré | ~~Faible~~ |
+| #005 | Élément Centré | Go to [Google.com](www.google.com)!  |
 
 ### Section : Balises HTML Pures
 
